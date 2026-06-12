@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_queue_simulation",
+  "source_file": "DataAnalyticsExcercises/SAS/QueueSimulation.sas",
+  "source_blob_sha": "3f6bed1ba007cf7ef7e56436002b8c721ce9a89a",
+  "source_commit": "6c6ea78c8b739f14bd56a7413e24f8ee2de48cbe",
+  "tier": "real_data",
+  "notes": "Discrete-event queue simulation using ranuni/ranexp for 200 arrivals (obs=100 limit applies). Builds event timeline, computes queue length, summarises with PROC MEANS. Second simulation variant omitted (produces empty dataset under obs=100 limit)."
+}

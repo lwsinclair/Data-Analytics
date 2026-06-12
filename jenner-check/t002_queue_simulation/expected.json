@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T14:25:00Z",
+  "_captured_run_id": "r_019ebc359733773295a77de4d55eb524",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote queue (100 rows, 8 columns).",
+    "NOTE: PROC PRINT data=queue",
+    "NOTE: PROC SORT data=events",
+    "NOTE: Wrote events (100 rows, 2 columns).",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

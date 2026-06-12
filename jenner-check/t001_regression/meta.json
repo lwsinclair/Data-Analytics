@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_regression",
+  "source_file": "DataAnalyticsExcercises/SAS/Regression.sas",
+  "source_blob_sha": "ffa7038a531d207b4af1c9b44fb56767cb18d479",
+  "source_commit": "6c6ea78c8b739f14bd56a7413e24f8ee2de48cbe",
+  "tier": "real_data",
+  "notes": "Linear regression on restaurant data (population vs sales, 11 obs inline). Three PROC REG runs: initial fit, fit with diagnostics output to regdata, and re-fit after outlier removal. Last section of original script trimmed due to typo (retaurant2) and malformed DATALINES block."
+}

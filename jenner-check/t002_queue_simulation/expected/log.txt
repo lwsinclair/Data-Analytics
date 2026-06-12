@@ -1,0 +1,66 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA queue
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Wrote queue (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=queue
+
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: DATA arrive
+
+
+NOTE: Read 100 rows from queue.
+NOTE: Wrote arrive (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA finish
+
+
+NOTE: Read 100 rows from queue.
+NOTE: Wrote finish (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA events
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 100 rows from arrive.
+NOTE: Read 100 rows from finish.
+NOTE: Wrote events (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=events
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from events.
+NOTE: Wrote events (100 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=events
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: DATA length
+
+
+NOTE: Read 100 rows from events.
+NOTE: Wrote length (100 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=length
+
+NOTE: PROC PRINT completed: 100 observations printed, 1 variables
+NOTE: DATA queue
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
